@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
@@ -48,3 +49,25 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+=======
+# TatianaConde04_Reto1
+
+# Reservas Online - App Móvil
+
+## Nombre del proyecto
+Reservas Online
+
+## Descripción
+Aplicación móvil desarrollada con React Native que permite a los usuarios consultar la disponibilidad de servicios y realizar reservas desde su dispositivo móvil.
+
+## Tecnologías utilizadas
+- React Native
+- Expo
+- JavaScript
+
+## Captura de pantalla
+(Aquí agregar la imagen de la pantalla de la aplicación)
+
+## Autor
+Tatiana Conde
+>>>>>>> 23ebfec8e5de0163a59747368966808a9dfe8676
